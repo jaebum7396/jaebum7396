@@ -19,4 +19,4 @@
   <img src="https://img.shields.io/badge/eclipseide-2C2255?style=for-the-badge&logo=eclipseide&logoColor=white">
 </div>
 
-#### [의정활동 아카이브](https://github.com/jaebum7396/legislative-archive) - 대한민국 국회 의정활동을 객관적으로 기록하고 공개하는 서비스
+#### [폴리랭커](https://github.com/jaebum7396/poliranker) - 국회 표결 · 법안 · 회의록 · 선거 결과를 찾아보는 사이트
